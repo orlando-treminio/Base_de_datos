@@ -1,0 +1,339 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\data_base\\catalogo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|solutionrelative:data_base\\catalogo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|c:\\users\\orlando chabarria\\downloads\\onedrive_2_11-11-2025\\data_base\\catalogo.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|solutionrelative:data_base\\catalogo.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|c:\\users\\orlando chabarria\\downloads\\onedrive_2_11-11-2025\\data_base\\catalogo.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|solutionrelative:data_base\\catalogo.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\data_base\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|solutionrelative:data_base\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\data_base\\c a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|solutionrelative:data_base\\c a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|c:\\users\\orlando chabarria\\downloads\\onedrive_2_11-11-2025\\data_base\\c a.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|solutionrelative:data_base\\c a.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|c:\\users\\orlando chabarria\\downloads\\onedrive_2_11-11-2025\\data_base\\c a.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|solutionrelative:data_base\\c a.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\data_base\\gestion de facturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|solutionrelative:data_base\\gestion de facturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|c:\\users\\orlando chabarria\\downloads\\onedrive_2_11-11-2025\\data_base\\factura.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|solutionrelative:data_base\\factura.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|c:\\users\\orlando chabarria\\downloads\\onedrive_2_11-11-2025\\data_base\\factura.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|solutionrelative:data_base\\factura.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|c:\\users\\orlando chabarria\\downloads\\onedrive_2_11-11-2025\\data_base\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|solutionrelative:data_base\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\data_base\\acerca de.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|solutionrelative:data_base\\acerca de.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\data_base\\catalogo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|solutionrelative:data_base\\catalogo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\data_base\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|solutionrelative:data_base\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\data_base\\c a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|solutionrelative:data_base\\c a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\data_base\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|solutionrelative:data_base\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\data_base\\gestion de facturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|solutionrelative:data_base\\gestion de facturas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\data_base\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|solutionrelative:data_base\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\data_base\\login.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|",
+      "RelativeMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|solutionrelative:data_base\\login.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\data_base\\login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5F5059F-3783-4B53-A9A9-03A3B048B565}|Data_base\\Data_base.csproj|solutionrelative:data_base\\login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Form1.cs",
+              "RelativeDocumentMoniker": "Data_base\\Form1.cs",
+              "ToolTip": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Form1.cs",
+              "RelativeToolTip": "Data_base\\Form1.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAowEcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T14:17:06.208Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "catalogo.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\catalogo.Designer.cs",
+              "RelativeDocumentMoniker": "Data_base\\catalogo.Designer.cs",
+              "ToolTip": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\catalogo.Designer.cs",
+              "RelativeToolTip": "Data_base\\catalogo.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T00:39:12.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "catalogo.resx",
+              "DocumentMoniker": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\catalogo.resx",
+              "RelativeDocumentMoniker": "Data_base\\catalogo.resx",
+              "ToolTip": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\catalogo.resx",
+              "RelativeToolTip": "Data_base\\catalogo.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-20T00:39:12.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "C a.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\C a.Designer.cs",
+              "RelativeDocumentMoniker": "Data_base\\C a.Designer.cs",
+              "ToolTip": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\C a.Designer.cs",
+              "RelativeToolTip": "Data_base\\C a.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T00:39:11.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "C a.resx",
+              "DocumentMoniker": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\C a.resx",
+              "RelativeDocumentMoniker": "Data_base\\C a.resx",
+              "ToolTip": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\C a.resx",
+              "RelativeToolTip": "Data_base\\C a.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-20T00:39:11.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Factura.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Factura.Designer.cs",
+              "RelativeDocumentMoniker": "Data_base\\Factura.Designer.cs",
+              "ToolTip": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Factura.Designer.cs",
+              "RelativeToolTip": "Data_base\\Factura.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T00:39:04.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Factura.resx",
+              "DocumentMoniker": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Factura.resx",
+              "RelativeDocumentMoniker": "Data_base\\Factura.resx",
+              "ToolTip": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Factura.resx",
+              "RelativeToolTip": "Data_base\\Factura.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-20T00:39:03.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Acerca de.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Acerca de.cs",
+              "RelativeDocumentMoniker": "Data_base\\Acerca de.cs",
+              "ToolTip": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Acerca de.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Data_base\\Acerca de.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:14:09.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "catalogo.cs",
+              "DocumentMoniker": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\catalogo.cs",
+              "RelativeDocumentMoniker": "Data_base\\catalogo.cs",
+              "ToolTip": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\catalogo.cs",
+              "RelativeToolTip": "Data_base\\catalogo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAB4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:06:53.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "catalogo.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\catalogo.cs",
+              "RelativeDocumentMoniker": "Data_base\\catalogo.cs",
+              "ToolTip": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\catalogo.cs [Design]",
+              "RelativeToolTip": "Data_base\\catalogo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:05:49.615Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "C a.cs",
+              "DocumentMoniker": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\C a.cs",
+              "RelativeDocumentMoniker": "Data_base\\C a.cs",
+              "ToolTip": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\C a.cs*",
+              "RelativeToolTip": "Data_base\\C a.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T13:49:33.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "C a.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\C a.cs",
+              "RelativeDocumentMoniker": "Data_base\\C a.cs",
+              "ToolTip": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\C a.cs [Dise\u00F1o]*",
+              "RelativeToolTip": "Data_base\\C a.cs [Dise\u00F1o]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T13:48:47.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Factura.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Factura.cs",
+              "RelativeDocumentMoniker": "Data_base\\Factura.cs",
+              "ToolTip": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Factura.cs [Design]",
+              "RelativeToolTip": "Data_base\\Factura.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T13:43:01.202Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Principal.cs",
+              "DocumentMoniker": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Principal.cs",
+              "RelativeDocumentMoniker": "Data_base\\Principal.cs",
+              "ToolTip": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Principal.cs*",
+              "RelativeToolTip": "Data_base\\Principal.cs*",
+              "ViewState": "AgIAAMsAAAAAAAAAAAAAAOAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T13:42:20.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Principal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Principal.cs",
+              "RelativeDocumentMoniker": "Data_base\\Principal.cs",
+              "ToolTip": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Principal.cs [Dise\u00F1o]*",
+              "RelativeToolTip": "Data_base\\Principal.cs [Dise\u00F1o]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T13:42:11.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Login.designer.cs",
+              "DocumentMoniker": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Login.designer.cs",
+              "RelativeDocumentMoniker": "Data_base\\Login.designer.cs",
+              "ToolTip": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Login.designer.cs",
+              "RelativeToolTip": "Data_base\\Login.designer.cs",
+              "ViewState": "AgIAAAUAAADgzMzMzMwYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T07:38:32.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Gestion de facturas.cs",
+              "DocumentMoniker": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Gestion de facturas.cs",
+              "RelativeDocumentMoniker": "Data_base\\Gestion de facturas.cs",
+              "ToolTip": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Gestion de facturas.cs*",
+              "RelativeToolTip": "Data_base\\Gestion de facturas.cs*",
+              "ViewState": "AgIAAB0AAAAAAAAAAABkPS8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T07:32:49.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Login.dbml",
+              "DocumentMoniker": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Login.dbml",
+              "RelativeDocumentMoniker": "Data_base\\Login.dbml",
+              "ToolTip": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Login.dbml",
+              "RelativeToolTip": "Data_base\\Login.dbml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001722|",
+              "WhenOpened": "2025-11-12T07:38:56.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Gestion de facturas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Gestion de facturas.cs",
+              "RelativeDocumentMoniker": "Data_base\\Gestion de facturas.cs",
+              "ToolTip": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Gestion de facturas.cs [Dise\u00F1o]*",
+              "RelativeToolTip": "Data_base\\Gestion de facturas.cs [Dise\u00F1o]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T07:32:45.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Form1.cs",
+              "RelativeDocumentMoniker": "Data_base\\Form1.cs",
+              "ToolTip": "C:\\Users\\Orlando chabarria\\Downloads\\OneDrive_2_11-11-2025\\Data_base\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Data_base\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T14:06:57.76Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Ignorar carpetas de Visual Studio
+.vs/
+# Ignorar la carpeta binaria y de depuración (Debug/Release)
+[Bb]in/
+[Oo]bj/
